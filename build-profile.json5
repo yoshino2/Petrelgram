@@ -2,18 +2,18 @@
   app: {
     signingConfigs: [
       {
-        name: 'default',
-        type: 'HarmonyOS',
-        material: {
-          certpath: 'C:\\Users\\龍\\.ohos\\config\\default_src_n8gD1OHt6gdyY1MvmdWjAIEgAaZEWytRA9yzBjQD0Nc=.cer',
-          keyAlias: 'debugKey',
-          keyPassword: '0000001aa8bd1165bf4b18a39a8bb34d8bdb1db023a3e81664ece79c91658280e44b359e68102fe44db6',
-          profile: 'C:\\Users\\龍\\.ohos\\config\\default_src_n8gD1OHt6gdyY1MvmdWjAIEgAaZEWytRA9yzBjQD0Nc=.p7b',
-          signAlg: 'SHA256withECDSA',
-          storeFile: 'C:\\Users\\龍\\.ohos\\config\\default_src_n8gD1OHt6gdyY1MvmdWjAIEgAaZEWytRA9yzBjQD0Nc=.p12',
-          storePassword: '0000001aa8bd1165bf4b18a39a8bb34d8bdb1db023a3e81664ece79c91658280e44b359e68102fe44db6',
-        },
-      },
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Administrator\\.ohos\\config\\default_Petrelgram_juDBc3um4Iz3RC82syZM1rDr0w-L9UvNuU39Tw2LsNE=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A5F0D4E2C9EAA141C8FFD798D56710CFF7C56005951BB797F0810A642988B9349612F786EF603",
+          "profile": "C:\\Users\\Administrator\\.ohos\\config\\default_Petrelgram_juDBc3um4Iz3RC82syZM1rDr0w-L9UvNuU39Tw2LsNE=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Administrator\\.ohos\\config\\default_Petrelgram_juDBc3um4Iz3RC82syZM1rDr0w-L9UvNuU39Tw2LsNE=.p12",
+          "storePassword": "0000001A47DBA4907FE65B69C04824ACF732A1686B58031093159BBA7F826CE8792A2F485A943AA81767"
+        }
+      }
     ],
     products: [
       {
@@ -41,7 +41,6 @@
     ],
   },
   modules: [
-
     {
       name: 'entry',
       srcPath: './entry',
